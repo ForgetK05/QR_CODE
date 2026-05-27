@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Premium Modern Palette -->
+    <color name="primary_start">#667eea</color>
+    <color name="primary_end">#764ba2</color>
+    <color name="accent_vibrant">#00d2ff</color>
+
+    <color name="bg_soft">#F8F9FD</color>
+    <color name="glass_white">#CCFFFFFF</color>
+    <color name="border_light">#20000000</color>
+
+    <color name="text_main">#2D3436</color>
+    <color name="text_sub">#636E72</color>
+
+    <!-- ZXing Colors -->
+    <color name="zxing_viewfinder_laser">#00d2ff</color>
+    <color name="zxing_possible_result_points">#C000d2ff</color>
+    <color name="zxing_viewfinder_mask">#80000000</color>
+</resources>
